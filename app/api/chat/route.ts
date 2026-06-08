@@ -88,7 +88,7 @@ export async function POST(req: NextRequest) {
           Authorization: `Bearer ${apiKey}`,
         },
         body: JSON.stringify({
-          model: "nvidia/llama-3.1-nemotron-70b-instruct",
+          model: "meta/llama-3.1-70b-instruct",
           messages: nvidiaMessages,
           temperature: 0.1,
           max_tokens: 512,
