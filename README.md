@@ -156,7 +156,7 @@ To customize the chatbot for your own business:
 
 - **Framework:** Next.js 14 (App Router, TypeScript)
 - **Styling:** Tailwind CSS
-- **AI:** NVIDIA NIM API (`nvidia/llama-3.1-nemotron-70b-instruct`)
+- **AI:** NVIDIA NIM API (`meta/llama-3.1-70b-instruct`)
 - **RAG:** In-memory TF-IDF-style retrieval (no external vector DB)
 - **Markdown:** react-markdown + remark-gfm
 - **Deployment:** Vercel
