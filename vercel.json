@@ -1,8 +1,5 @@
 {
   "framework": "nextjs",
   "buildCommand": "next build",
-  "outputDirectory": ".next",
-  "env": {
-    "NVIDIA_API_KEY": "@nvidia_api_key"
-  }
+  "outputDirectory": ".next"
 }
