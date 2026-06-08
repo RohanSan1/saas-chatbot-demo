@@ -30,7 +30,7 @@
 │                           ▼                             │
 │  ┌────────────────────────────────────────────────────┐ │
 │  │  NVIDIA NIM API (streaming)                        │ │
-│  │  Model: nvidia/llama-3.1-nemotron-70b-instruct     │ │
+│  │  Model: meta/llama-3.1-70b-instruct                │ │
 │  └────────────────────────────────────────────────────┘ │
 └─────────────────────────────────────────────────────────┘
 ```
@@ -69,7 +69,7 @@ saas-chatbot-demo/
 │   └── faqs.json               # 20 general FAQs
 ├── package.json
 ├── tsconfig.json
-├── next.config.ts
+├── next.config.js
 ├── tailwind.config.ts
 ├── postcss.config.js
 ├── vercel.json
