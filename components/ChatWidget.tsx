@@ -303,6 +303,8 @@ export default function ChatWidget() {
             <div className="flex items-end gap-2">
               <textarea
                 ref={textareaRef}
+                id="chat-input"
+                name="message"
                 value={input}
                 onChange={handleInput}
                 onKeyDown={handleKeyDown}
