@@ -1,0 +1,124 @@
+{
+  "faqs": [
+    {
+      "id": "faq-001",
+      "category": "Billing",
+      "question": "How does NexFlow billing work?",
+      "answer": "NexFlow bills on a monthly or annual basis. Annual plans receive a 20% discount. You can upgrade, downgrade, or cancel at any time from your account settings. Changes take effect at the start of your next billing cycle."
+    },
+    {
+      "id": "faq-002",
+      "category": "Billing",
+      "question": "Is there a free trial available?",
+      "answer": "Yes! Every new account gets a 14-day free trial of our Pro plan with no credit card required. At the end of the trial, you can choose to upgrade to a paid plan or continue with our limited free tier."
+    },
+    {
+      "id": "faq-003",
+      "category": "Billing",
+      "question": "What payment methods do you accept?",
+      "answer": "We accept all major credit cards (Visa, Mastercard, American Express), ACH bank transfers, and wire transfers for Enterprise plans. We also support invoicing with NET-30 terms for annual Enterprise contracts."
+    },
+    {
+      "id": "faq-004",
+      "category": "Billing",
+      "question": "Can I get a refund if I'm not satisfied?",
+      "answer": "We offer a 30-day money-back guarantee for annual plans. Monthly plans can be cancelled anytime with no refund for the current billing period. Contact support@nexflow.io for refund requests."
+    },
+    {
+      "id": "faq-005",
+      "category": "Cancellation",
+      "question": "How do I cancel my subscription?",
+      "answer": "You can cancel your subscription at any time from Account Settings → Billing → Cancel Plan. Your access continues until the end of your current billing period. All your data is retained for 30 days after cancellation, during which you can export it."
+    },
+    {
+      "id": "faq-006",
+      "category": "Cancellation",
+      "question": "Will I lose my data if I cancel?",
+      "answer": "Your data is retained for 30 days after cancellation. During this period, you can export all your workflows, analytics, and settings. After 30 days, data is permanently deleted in accordance with our data retention policy."
+    },
+    {
+      "id": "faq-007",
+      "category": "Security",
+      "question": "How secure is NexFlow?",
+      "answer": "NexFlow is SOC 2 Type II and ISO 27001 certified. All data is encrypted at rest (AES-256) and in transit (TLS 1.3). We undergo annual third-party penetration testing by NCC Group and maintain an active bug bounty program on HackerOne."
+    },
+    {
+      "id": "faq-008",
+      "category": "Security",
+      "question": "Do you support Single Sign-On (SSO)?",
+      "answer": "Yes, SSO is available on Pro and Enterprise plans. We support SAML 2.0 and OpenID Connect protocols, integrating with providers like Okta, Azure AD, Google Workspace, and OneLogin."
+    },
+    {
+      "id": "faq-009",
+      "category": "Security",
+      "question": "Where is my data stored?",
+      "answer": "We offer data residency in the US (AWS us-east-1), EU (AWS eu-west-1), and APAC (AWS ap-southeast-1). Enterprise customers can select their preferred region during onboarding. All regions maintain the same security standards."
+    },
+    {
+      "id": "faq-010",
+      "category": "Data Privacy",
+      "question": "Is NexFlow GDPR compliant?",
+      "answer": "Yes, NexFlow is fully GDPR compliant. We offer a Data Processing Agreement (DPA), support data subject access requests (DSARs), and provide tools for customers to export and delete personal data. Our DPA is available at nexflow.io/dpa."
+    },
+    {
+      "id": "faq-011",
+      "category": "Data Privacy",
+      "question": "Do you sell or share customer data?",
+      "answer": "Absolutely not. We never sell, share, or monetize customer data. Your data is yours. We only access customer data for support purposes with explicit consent, and all access is logged and auditable."
+    },
+    {
+      "id": "faq-012",
+      "category": "Data Privacy",
+      "question": "Can I export all my data from NexFlow?",
+      "answer": "Yes, you can export all your data at any time from Account Settings → Data → Export. We support JSON, CSV, and XML formats. Enterprise customers also have access to our API for programmatic data export."
+    },
+    {
+      "id": "faq-013",
+      "category": "Uptime & Reliability",
+      "question": "What is your uptime SLA?",
+      "answer": "Our platform maintains a 99.95% uptime SLA for Pro plans and 99.99% for Enterprise plans. We publish real-time status updates at status.nexflow.io. If we fall below the SLA, affected customers receive service credits."
+    },
+    {
+      "id": "faq-014",
+      "category": "Uptime & Reliability",
+      "question": "How do you handle scheduled maintenance?",
+      "answer": "Scheduled maintenance windows are communicated at least 72 hours in advance via email and in-app notifications. We perform maintenance during low-traffic periods (Saturday 2-6 AM UTC) and minimize downtime through blue-green deployments."
+    },
+    {
+      "id": "faq-015",
+      "category": "Getting Started",
+      "question": "How long does it take to set up NexFlow?",
+      "answer": "Most teams are up and running within 30 minutes for basic workflows. Our guided setup wizard walks you through connecting your first integration and building your first workflow. For complex implementations, our Professional Services team offers structured onboarding programs."
+    },
+    {
+      "id": "faq-016",
+      "category": "Getting Started",
+      "question": "Do I need technical skills to use NexFlow?",
+      "answer": "No! NexFlow is designed for operations teams, not developers. Our visual drag-and-drop workflow builder requires zero coding. However, developers can extend NexFlow using our API and custom code blocks for advanced use cases."
+    },
+    {
+      "id": "faq-017",
+      "category": "Support",
+      "question": "What support channels are available?",
+      "answer": "Starter plans include email support (48-hour response). Pro plans add live chat (4-hour response) and phone support during business hours. Enterprise plans include 24/7 priority support with a dedicated account manager and 1-hour response SLA."
+    },
+    {
+      "id": "faq-018",
+      "category": "Support",
+      "question": "Do you offer training for new users?",
+      "answer": "Yes! We provide free video tutorials, documentation, and weekly live webinars. Pro and Enterprise customers also get access to NexFlow Academy, our self-paced training platform. Enterprise customers receive custom training sessions for their team."
+    },
+    {
+      "id": "faq-019",
+      "category": "Integrations",
+      "question": "What tools does NexFlow integrate with?",
+      "answer": "NexFlow integrates with 150+ tools including Salesforce, HubSpot, Slack, Jira, GitHub, Google Workspace, Microsoft 365, Notion, Airtable, Zendesk, Intercom, Stripe, and many more. We also offer a REST API and webhook support for custom integrations."
+    },
+    {
+      "id": "faq-020",
+      "category": "Integrations",
+      "question": "Can I build custom integrations?",
+      "answer": "Absolutely. Pro and Enterprise plans include access to our REST API with comprehensive documentation. You can also use our webhook system to connect any service that supports HTTP callbacks. Enterprise customers get access to our custom connector SDK."
+    }
+  ]
+}

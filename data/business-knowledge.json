@@ -1,0 +1,429 @@
+{
+  "products": {
+    "subscriptionPlans": [
+      {
+        "id": "plan-starter",
+        "name": "Starter",
+        "price": {
+          "monthly": 29,
+          "annual": 23,
+          "currency": "USD",
+          "perSeat": true
+        },
+        "description": "The Starter plan is designed for small teams just beginning their automation journey. It provides access to core workflow building capabilities with essential integrations and standard support. Perfect for teams of 1-10 members who want to eliminate repetitive manual tasks and establish basic operational processes without a steep learning curve.",
+        "keyFeatures": [
+          "Up to 10 active workflows",
+          "5 team members included",
+          "15 integrations",
+          "Basic analytics dashboard",
+          "Email support (48-hour SLA)",
+          "1,000 workflow executions per month",
+          "Standard templates library",
+          "Single workspace"
+        ],
+        "useCases": [
+          "A 5-person marketing team automating their social media posting schedule and lead capture forms",
+          "A small e-commerce business syncing orders between their storefront and accounting software",
+          "A freelance agency automating client onboarding and invoice generation"
+        ],
+        "limitations": [
+          "No custom code blocks",
+          "No API access",
+          "No SSO/SAML support",
+          "Limited to 15 integrations",
+          "No audit log",
+          "No priority support"
+        ],
+        "supportChannels": ["Email"],
+        "supportResponseTime": "48 hours",
+        "sla": "99.5% uptime"
+      },
+      {
+        "id": "plan-pro",
+        "name": "Pro",
+        "price": {
+          "monthly": 79,
+          "annual": 63,
+          "currency": "USD",
+          "perSeat": true
+        },
+        "description": "The Pro plan is built for growing teams that need advanced automation capabilities and deeper integrations. It unlocks custom code blocks, the full integration library, advanced analytics, and priority support. Ideal for teams of 10-100 members running multiple complex workflows across departments who need reliability and flexibility.",
+        "keyFeatures": [
+          "Unlimited active workflows",
+          "25 team members included",
+          "150+ integrations",
+          "Advanced analytics with custom reports",
+          "Live chat + email support (4-hour SLA)",
+          "50,000 workflow executions per month",
+          "Custom code blocks (JavaScript/Python)",
+          "API access with 10,000 calls/day",
+          "SSO/SAML support",
+          "Audit log (90 days)",
+          "Multiple workspaces",
+          "Webhook triggers",
+          "Conditional logic and branching",
+          "Version history (30 days)"
+        ],
+        "useCases": [
+          "A 50-person sales team building complex lead scoring and routing workflows with Salesforce, HubSpot, and Slack integration",
+          "A mid-market finance department automating expense approvals, purchase orders, and monthly reporting across multiple tools",
+          "An operations team managing cross-functional project workflows with conditional routing based on team capacity"
+        ],
+        "limitations": [
+          "Limited to 50,000 executions/month (additional at $0.002 each)",
+          "Audit log retained for 90 days only",
+          "No dedicated account manager",
+          "No custom SLA",
+          "No on-premise deployment option"
+        ],
+        "supportChannels": ["Email", "Live Chat", "Phone (business hours)"],
+        "supportResponseTime": "4 hours",
+        "sla": "99.95% uptime"
+      },
+      {
+        "id": "plan-enterprise",
+        "name": "Enterprise",
+        "price": {
+          "monthly": "Custom",
+          "annual": "Custom",
+          "currency": "USD",
+          "perSeat": true
+        },
+        "description": "The Enterprise plan is tailored for large organizations with complex automation needs, strict compliance requirements, and high-volume workflow execution. It includes everything in Pro plus unlimited executions, HIPAA compliance, dedicated infrastructure, custom SLAs, and white-glove support with a dedicated account manager. Designed for teams of 100+ members across multiple departments.",
+        "keyFeatures": [
+          "Unlimited active workflows",
+          "Unlimited team members",
+          "150+ integrations + custom connectors",
+          "Enterprise analytics with BI export",
+          "24/7 priority support (1-hour SLA)",
+          "Unlimited workflow executions",
+          "Custom code blocks + custom connector SDK",
+          "Full API access (unlimited)",
+          "SSO/SAML + SCIM provisioning",
+          "Audit log (unlimited retention)",
+          "Unlimited workspaces",
+          "HIPAA compliance",
+          "Dedicated infrastructure option",
+          "Custom SLA agreements",
+          "Data residency selection (US/EU/APAC)",
+          "Version history (unlimited)",
+          "Dedicated account manager",
+          "Custom training sessions",
+          "99.99% uptime SLA"
+        ],
+        "useCases": [
+          "A 500-person enterprise deploying organization-wide automation across HR (onboarding/offboarding), IT (incident management), Finance (AP/AR automation), and Legal (contract review workflows)",
+          "A healthcare company automating patient intake, appointment scheduling, and compliance reporting while maintaining HIPAA compliance",
+          "A financial services firm building complex multi-step approval workflows with regulatory audit trails and SOX compliance"
+        ],
+        "limitations": [
+          "Requires annual commitment for custom pricing",
+          "Custom connectors may require professional services engagement",
+          "On-premise deployment has additional infrastructure costs",
+          "Some advanced features require admin configuration"
+        ],
+        "supportChannels": ["Email", "Live Chat", "Phone (24/7)", "Dedicated Slack Channel", "Video Call"],
+        "supportResponseTime": "1 hour",
+        "sla": "99.99% uptime"
+      }
+    ],
+    "coreModules": [
+      {
+        "id": "module-workflow-builder",
+        "name": "Workflow Builder",
+        "description": "The Workflow Builder is NexFlow's flagship visual automation designer that enables teams to create complex multi-step workflows without writing a single line of code. Using an intuitive drag-and-drop interface, users can connect triggers, actions, conditions, and loops to automate any business process. The builder supports real-time collaboration, version history, and instant testing so teams can iterate quickly and deploy with confidence.",
+        "keyFeatures": [
+          "Visual drag-and-drop canvas",
+          "200+ pre-built action blocks",
+          "Conditional logic (if/else, switch)",
+          "Loops and iterators",
+          "Error handling with retry logic",
+          "Real-time collaboration (multiplayer editing)",
+          "Instant test runs with sample data",
+          "Template library with 50+ industry templates",
+          "Custom code blocks (JavaScript/Python)",
+          "Sub-workflow composition",
+          "Scheduled and event-driven triggers",
+          "Parallel execution branches"
+        ],
+        "useCases": [
+          "Automating employee onboarding: when a new hire is added in BambooHR, NexFlow creates accounts in Google Workspace, Slack, and Jira, sends a welcome email, assigns onboarding tasks to relevant managers, and schedules orientation meetings",
+          "Building a multi-stage customer support escalation: ticket created in Zendesk → classify urgency with AI → route to appropriate team → notify in Slack → create follow-up task if not resolved in 4 hours → escalate to manager if not resolved in 24 hours",
+          "Syncing inventory across systems: when stock changes in Shopify, update quantities in Warehouse Management System, alert procurement if below threshold, and update the ERP system"
+        ],
+        "faqs": [
+          {
+            "question": "Can non-technical users build workflows?",
+            "answer": "Absolutely. The Workflow Builder is designed for operations teams, not developers. The drag-and-drop interface requires zero coding knowledge. We also provide 50+ templates to get started quickly."
+          },
+          {
+            "question": "What happens if a workflow step fails?",
+            "answer": "NexFlow has built-in error handling. You can configure automatic retries (up to 5 attempts with exponential backoff), fallback paths, and alert notifications. Failed executions are logged with full context for debugging."
+          },
+          {
+            "question": "Can multiple people edit a workflow at the same time?",
+            "answer": "Yes, Pro and Enterprise plans support real-time multiplayer editing. You'll see collaborators' cursors and changes in real-time, similar to Google Docs. Changes are automatically saved with full version history."
+          },
+          {
+            "question": "How many steps can a single workflow have?",
+            "answer": "There's no hard limit on workflow steps. However, for optimal performance, we recommend keeping workflows under 100 steps. For complex processes, use sub-workflows to break them into modular, reusable components."
+          },
+          {
+            "question": "Can I test a workflow before deploying it?",
+            "answer": "Yes! The Workflow Builder includes an instant test mode that runs your workflow with sample data. You can see each step execute in real-time, inspect inputs and outputs, and identify issues before going live."
+          },
+          {
+            "question": "Do workflows run in real-time?",
+            "answer": "Workflows can be triggered in real-time (via webhooks, API calls, or integration events), on a schedule (cron-based), or manually. Real-time triggers typically execute within 2-5 seconds of the triggering event."
+          }
+        ],
+        "competitorComparison": {
+          "vsCompetitorA": "Unlike basic automation tools that only support linear workflows, NexFlow's Workflow Builder supports complex branching, loops, parallel execution, and sub-workflows. Our real-time collaboration feature is unique in the market.",
+          "vsCompetitorB": "While some platforms require coding for advanced logic, NexFlow provides a visual interface for conditions, loops, and error handling. Custom code blocks are optional, not required.",
+          "vsCompetitorC": "NexFlow offers 200+ action blocks out of the box compared to the typical 50-80. Our template library is also 3x larger, covering more industries and use cases."
+        },
+        "knownLimitations": [
+          "Maximum 5 concurrent test runs per workflow",
+          "Custom code blocks have a 30-second execution timeout",
+          "Sub-workflows can nest up to 5 levels deep",
+          "Real-time collaboration supports up to 10 simultaneous editors"
+        ],
+        "integrations": ["All 150+ platform integrations", "REST API", "Webhooks", "Custom connectors (Enterprise)"]
+      },
+      {
+        "id": "module-analytics-dashboard",
+        "name": "Analytics Dashboard",
+        "description": "The Analytics Dashboard provides real-time visibility into your automation performance, team productivity, and operational efficiency. Track workflow execution metrics, identify bottlenecks, measure time saved, and demonstrate ROI to stakeholders. With customizable widgets, scheduled reports, and data export capabilities, you can build the exact views your team needs to make data-driven decisions about your automation strategy.",
+        "keyFeatures": [
+          "Real-time execution monitoring",
+          "Customizable dashboard widgets",
+          "Pre-built report templates (12 included)",
+          "Time-saved calculator",
+          "ROI measurement tools",
+          "Bottleneck identification",
+          "Team productivity metrics",
+          "Scheduled email reports (daily/weekly/monthly)",
+          "Data export (CSV, PDF, JSON)",
+          "BI tool integration (Tableau, Power BI, Looker)",
+          "Custom date range filtering",
+          "Drill-down to individual executions"
+        ],
+        "useCases": [
+          "An operations manager creating a weekly executive report showing total hours saved, workflows executed, error rates, and cost savings across all departments",
+          "A team lead monitoring real-time workflow performance during a product launch to ensure all automated processes (order fulfillment, notifications, inventory updates) are executing correctly",
+          "A CFO reviewing monthly ROI dashboards to justify the automation budget and identify opportunities for additional automation investments"
+        ],
+        "faqs": [
+          {
+            "question": "How is 'time saved' calculated?",
+            "answer": "We estimate time saved based on the average manual execution time for each workflow step (benchmarked across our customer base) multiplied by the number of automated executions. You can also set custom time estimates per step."
+          },
+          {
+            "question": "Can I create custom reports?",
+            "answer": "Yes, Pro and Enterprise plans support fully custom reports with drag-and-drop widget configuration. You can combine any metrics, apply filters, and schedule automated delivery to stakeholders."
+          },
+          {
+            "question": "How far back does analytics data go?",
+            "answer": "Pro plans retain detailed analytics for 90 days and summary data for 1 year. Enterprise plans retain all data indefinitely with full granularity."
+          },
+          {
+            "question": "Can I share dashboards with external stakeholders?",
+            "answer": "Yes, you can generate shareable dashboard links (view-only) that don't require a NexFlow account. Enterprise plans also support embedded dashboards for internal portals."
+          },
+          {
+            "question": "Does the analytics dashboard show real-time data?",
+            "answer": "Yes, execution metrics update in real-time with a typical latency of under 5 seconds. Historical reports are updated every 15 minutes."
+          }
+        ],
+        "competitorComparison": {
+          "vsCompetitorA": "Most competitors only show basic execution counts and pass/fail rates. NexFlow provides deep operational analytics including bottleneck analysis, time-saved calculations, and ROI measurement.",
+          "vsCompetitorB": "While others charge extra for advanced analytics, NexFlow includes comprehensive dashboards in all paid plans. BI integration is available on Pro and above."
+        },
+        "knownLimitations": [
+          "Custom widgets limited to 20 per dashboard",
+          "Scheduled reports limited to daily frequency on Starter plan",
+          "BI integration requires Pro plan or higher",
+          "Real-time monitoring shows maximum 100 concurrent workflows"
+        ],
+        "integrations": ["Tableau", "Power BI", "Looker", "Google Sheets", "Slack (for report delivery)", "Email"]
+      },
+      {
+        "id": "module-integrations-hub",
+        "name": "Integrations Hub",
+        "description": "The Integrations Hub is NexFlow's connectivity layer that enables seamless data flow between 150+ business tools. Each integration is built and maintained by our team, with deep bidirectional sync capabilities, field mapping, and transformation options. The Hub handles authentication (OAuth 2.0, API keys, basic auth), rate limiting, and error recovery automatically so you can focus on building workflows rather than managing API connections.",
+        "keyFeatures": [
+          "150+ pre-built integrations",
+          "Bidirectional data sync",
+          "OAuth 2.0 and API key authentication",
+          "Custom field mapping and transformation",
+          "Automatic rate limit handling",
+          "Connection health monitoring",
+          "Sandbox testing environment",
+          "Custom webhook receivers",
+          "REST API connector for any HTTP service",
+          "Bulk data operations",
+          "Data format conversion (JSON, XML, CSV)",
+          "Connection status alerts"
+        ],
+        "useCases": [
+          "Connecting Salesforce, HubSpot, and Marketo to create a unified lead management pipeline where data flows automatically between marketing, sales, and CRM systems",
+          "Integrating Jira, GitHub, and Slack to automate development workflows: pull request created → update Jira ticket → notify team in Slack → run CI checks → merge approval workflow",
+          "Syncing customer data between Zendesk, Intercom, and a data warehouse to create a 360-degree customer view for support agents and analytics teams"
+        ],
+        "faqs": [
+          {
+            "question": "How do you handle API authentication?",
+            "answer": "NexFlow supports OAuth 2.0 (preferred), API keys, and basic authentication. For OAuth, we handle the entire token lifecycle including refresh. Credentials are encrypted and stored securely."
+          },
+          {
+            "question": "What happens if an integration's API goes down?",
+            "answer": "NexFlow automatically retries failed connections with exponential backoff (up to 5 attempts). If the issue persists, workflows are paused (not failed) and resume automatically when the connection is restored. You'll receive a notification about the disruption."
+          },
+          {
+            "question": "Can I connect to internal/private APIs?",
+            "answer": "Yes, using our REST API connector, you can connect to any HTTP-based API. Enterprise customers can also use our VPN tunnel feature for connections to internal networks."
+          },
+          {
+            "question": "How often is integration data synced?",
+            "answer": "Real-time integrations (webhook-based) sync within 2-5 seconds. Polling-based integrations check for updates every 1-5 minutes depending on the plan. You can configure custom polling intervals on Pro and above."
+          },
+          {
+            "question": "Do you support custom field mapping?",
+            "answer": "Yes, every integration includes a visual field mapping interface. You can map source fields to destination fields, apply transformations (format dates, concatenate strings, conditional values), and save mapping templates for reuse."
+          }
+        ],
+        "competitorComparison": {
+          "vsCompetitorA": "NexFlow offers true bidirectional sync with conflict resolution, while competitors typically support one-way data pushes. Our field mapping supports complex transformations, not just simple one-to-one mappings.",
+          "vsCompetitorB": "We maintain all integrations in-house (not third-party connectors), ensuring higher reliability and faster support resolution. Our average integration uptime is 99.97%."
+        },
+        "knownLimitations": [
+          "Starter plan limited to 15 integrations",
+          "Custom REST API connector limited to 100 endpoints per connection",
+          "Bulk operations capped at 10,000 records per execution",
+          "VPN tunnel feature requires Enterprise plan",
+          "Some integrations have vendor-imposed rate limits we cannot override"
+        ],
+        "integrations": ["Salesforce", "HubSpot", "Slack", "Jira", "GitHub", "Google Workspace", "Microsoft 365", "Notion", "Airtable", "Zendesk", "Intercom", "Stripe", "Shopify", "Snowflake", "150+ total"]
+      }
+    ],
+    "professionalServices": [
+      {
+        "id": "service-onboarding",
+        "name": "NexFlow Onboarding Program",
+        "description": "The NexFlow Onboarding Program is a structured, hands-on engagement designed to get your team from zero to fully automated in record time. A dedicated onboarding specialist works with your team to identify automation opportunities, design and build your first 5-10 workflows, configure integrations, set up analytics dashboards, and train your team on best practices. The program includes weekly check-ins, documentation, and a 30-day post-launch support window.",
+        "pricing": {
+          "standard": 2500,
+          "premium": 5000,
+          "currency": "USD",
+          "type": "one-time"
+        },
+        "timeline": "Standard: 2 weeks | Premium: 4 weeks",
+        "deliverables": [
+          "Discovery workshop (2 hours) to map automation opportunities",
+          "Custom workflow design and implementation (5-10 workflows)",
+          "Integration setup and configuration (up to 10 integrations)",
+          "Analytics dashboard configuration",
+          "Team training sessions (up to 3 sessions, 1 hour each)",
+          "Best practices documentation",
+          "30-day post-launch email support"
+        ],
+        "keyFeatures": [
+          "Dedicated onboarding specialist",
+          "Tailored workflow design",
+          "Hands-on integration setup",
+          "Team training and enablement",
+          "Post-launch support window"
+        ],
+        "useCases": [
+          "A 30-person marketing agency migrating from manual spreadsheet-based processes to automated client management, reporting, and billing workflows",
+          "A mid-market SaaS company implementing sales-to-CS handoff automation, renewal tracking, and usage-based alerting across Salesforce, Gainsight, and Slack"
+        ],
+        "faqs": [
+          {
+            "question": "What's the difference between Standard and Premium onboarding?",
+            "answer": "Standard (2 weeks, $2,500) covers 5 workflows, 5 integrations, and 2 training sessions. Premium (4 weeks, $5,000) covers 10 workflows, 10 integrations, 3 training sessions, and includes advanced topics like custom code blocks and API usage."
+          },
+          {
+            "question": "Do we need to prepare anything before onboarding starts?",
+            "answer": "We'll send a pre-onboarding questionnaire covering your current tools, processes, and goals. Having a list of your top 5-10 manual processes you'd like to automate helps us hit the ground running."
+          },
+          {
+            "question": "Can onboarding be done remotely?",
+            "answer": "Yes, all onboarding sessions are conducted remotely via video call. For Enterprise customers in major metro areas, on-site onboarding is available at an additional cost."
+          },
+          {
+            "question": "What happens after the 30-day post-launch window?",
+            "answer": "After 30 days, you'll have access to our standard support channels based on your plan. Many customers opt for a quarterly optimization review to continuously improve their automation setup."
+          }
+        ],
+        "knownLimitations": [
+          "Maximum 10 integrations in Premium package",
+          "On-site visits available in select cities only",
+          "Custom code block training requires Premium package",
+          "Additional workflows beyond package limit billed at $250 each"
+        ]
+      },
+      {
+        "id": "service-custom-integration",
+        "name": "Custom Integration Setup",
+        "description": "The Custom Integration Setup service is for organizations that need to connect NexFlow with proprietary systems, legacy software, or services not covered by our 150+ built-in integrations. Our integration engineers build, test, and deploy custom connectors tailored to your specific API specifications. This includes authentication setup, field mapping, error handling, and ongoing maintenance. Each custom integration comes with documentation and a handoff session to ensure your team can manage it going forward.",
+        "pricing": {
+          "simple": 3000,
+          "complex": 7500,
+          "enterprise": "Custom",
+          "currency": "USD",
+          "type": "per-integration"
+        },
+        "timeline": "Simple: 1-2 weeks | Complex: 3-4 weeks | Enterprise: Custom scoping",
+        "deliverables": [
+          "API assessment and feasibility review",
+          "Custom connector development",
+          "Authentication configuration",
+          "Field mapping and data transformation",
+          "Error handling and retry logic",
+          "Sandbox and production deployment",
+          "Technical documentation",
+          "Team handoff session (1 hour)",
+          "30-day maintenance window"
+        ],
+        "keyFeatures": [
+          "Dedicated integration engineer",
+          "Custom connector built to your specs",
+          "Full authentication support (OAuth, API key, basic, custom)",
+          "Bidirectional data sync",
+          "Comprehensive error handling",
+          "Technical documentation and handoff"
+        ],
+        "useCases": [
+          "Connecting NexFlow to a proprietary ERP system built on SAP with custom RFC endpoints that require specialized authentication and data transformation",
+          "Integrating with an internal ITSM tool (ServiceNow custom instance) with complex ticket routing rules and custom field schemas",
+          "Building a connector to a legacy mainframe system via a REST API wrapper, enabling modern automation workflows to trigger batch processes"
+        ],
+        "faqs": [
+          {
+            "question": "How do you determine if an integration is 'simple' vs 'complex'?",
+            "answer": "Simple integrations involve a REST API with standard OAuth/API key auth, straightforward data models, and one-way or basic bidirectional sync. Complex integrations involve non-standard auth, large data models, real-time sync requirements, or custom data transformations."
+          },
+          {
+            "question": "Do you maintain custom integrations long-term?",
+            "answer": "The initial build includes a 30-day maintenance window. After that, you can add our Integration Care plan ($500/month per integration) for ongoing maintenance, updates, and support. Or your team can manage it using the documentation we provide."
+          },
+          {
+            "question": "Can we build custom integrations ourselves?",
+            "answer": "Yes! Pro and Enterprise plans include the REST API connector and webhook system. For advanced use cases, Enterprise customers get access to our Custom Connector SDK with full documentation and developer support."
+          },
+          {
+            "question": "What if the third-party API changes after the integration is built?",
+            "answer": "During the 30-day maintenance window, we handle any API changes at no additional cost. After that, API change adaptation is covered under the Integration Care plan or can be handled as a separate engagement."
+          }
+        ],
+        "knownLimitations": [
+          "Minimum 1-week lead time to start engagement",
+          "Requires access to target API documentation and test environment",
+          "Some legacy systems may require additional middleware",
+          "Enterprise custom scoping requires a paid discovery phase ($1,500)"
+        ]
+      }
+    ]
+  }
+}

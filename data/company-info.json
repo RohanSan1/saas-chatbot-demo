@@ -1,0 +1,73 @@
+{
+  "company": {
+    "name": "NexFlow",
+    "tagline": "Automate your ops, accelerate your growth.",
+    "industry": "Workflow Automation & Team Productivity",
+    "founded": "2021",
+    "headquarters": "San Francisco, CA",
+    "offices": ["San Francisco, CA", "Austin, TX", "London, UK", "Singapore"],
+    "teamSize": "280+",
+    "customers": "2,000+",
+    "website": "https://nexflow.io",
+    "supportEmail": "support@nexflow.io",
+    "salesEmail": "sales@nexflow.io",
+    "phone": "+1 (415) 555-0192",
+    "mission": "To empower every team with intelligent automation that eliminates busywork and unlocks human potential.",
+    "foundingStory": "NexFlow was born in 2021 when our founders, former operations leaders at fast-growing startups, realized that mid-market companies were drowning in manual processes but couldn't afford enterprise automation platforms. They set out to build a solution that was powerful enough for complex workflows yet intuitive enough for non-technical teams. Today, NexFlow serves over 2,000 companies worldwide, from 10-person startups to 5,000-employee enterprises.",
+    "values": [
+      {
+        "title": "Simplicity First",
+        "description": "Complex problems deserve elegant, simple solutions. We obsess over reducing friction."
+      },
+      {
+        "title": "Customer Obsession",
+        "description": "Every feature we build starts with a real customer problem. We measure success by customer outcomes."
+      },
+      {
+        "title": "Relentless Reliability",
+        "description": "Our customers depend on NexFlow for mission-critical operations. We treat uptime as sacred."
+      },
+      {
+        "title": "Transparent by Default",
+        "description": "No hidden fees, no surprise changes. We believe trust is built through radical transparency."
+      }
+    ],
+    "leadership": [
+      {
+        "name": "Sarah Chen",
+        "role": "CEO & Co-Founder",
+        "bio": "Former VP of Operations at ScaleUp Inc. 15 years in enterprise software."
+      },
+      {
+        "name": "Marcus Rivera",
+        "role": "CTO & Co-Founder",
+        "bio": "Previously Staff Engineer at Stripe. Built automation systems processing 10M+ events/day."
+      },
+      {
+        "name": "Priya Patel",
+        "role": "VP of Product",
+        "bio": "Former Product Lead at Notion. Passionate about building tools teams actually love using."
+      },
+      {
+        "name": "James Okonkwo",
+        "role": "VP of Engineering",
+        "bio": "Ex-Google, ex-Datadog. Leads a team of 80+ engineers across 4 time zones."
+      }
+    ],
+    "security": {
+      "certifications": ["SOC 2 Type II", "ISO 27001", "GDPR Compliant", "HIPAA Compliant (Enterprise)"],
+      "dataEncryption": "AES-256 at rest, TLS 1.3 in transit",
+      "dataResidency": "US, EU, APAC",
+      "penetrationTesting": "Annual third-party penetration testing by NCC Group",
+      "bugBounty": "Active program on HackerOne"
+    },
+    "contact": {
+      "support": "support@nexflow.io",
+      "sales": "sales@nexflow.io",
+      "press": "press@nexflow.io",
+      "careers": "careers@nexflow.io",
+      "phone": "+1 (415) 555-0192",
+      "address": "548 Market Street, Suite 300, San Francisco, CA 94104"
+    }
+  }
+}
